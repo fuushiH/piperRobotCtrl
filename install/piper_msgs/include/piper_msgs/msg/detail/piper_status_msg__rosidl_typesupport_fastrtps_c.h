@@ -1,0 +1,1 @@
+/root/piper_ros2_ws/build/piper_msgs/rosidl_typesupport_fastrtps_c/piper_msgs/msg/detail/piper_status_msg__rosidl_typesupport_fastrtps_c.h

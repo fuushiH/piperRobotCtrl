@@ -1,0 +1,1 @@
+/root/piper_ros2_ws/build/piper_description/ament_cmake_core/piper_descriptionConfig-version.cmake

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/root/piper_ros2_ws/build/piper_msgs/rosidl_generator_py/piper_msgs/libpiper_msgs__python.so" "TARGETS" "piper_msgs__python" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")

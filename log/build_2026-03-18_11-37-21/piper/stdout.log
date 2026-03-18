@@ -1,0 +1,26 @@
+running develop
+running egg_info
+creating piper.egg-info
+writing piper.egg-info/PKG-INFO
+writing dependency_links to piper.egg-info/dependency_links.txt
+writing entry points to piper.egg-info/entry_points.txt
+writing requirements to piper.egg-info/requires.txt
+writing top-level names to piper.egg-info/top_level.txt
+writing manifest file 'piper.egg-info/SOURCES.txt'
+reading manifest file 'piper.egg-info/SOURCES.txt'
+writing manifest file 'piper.egg-info/SOURCES.txt'
+running build_ext
+Creating /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/site.py
+Creating /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper.egg-link (link to .)
+Installing piper_single_ctrl script to /root/piper_ros2_ws/install/piper/lib/piper
+
+Installed /root/piper_ros2_ws/build/piper
+running symlink_data
+creating /root/piper_ros2_ws/install/piper/share/ament_index
+creating /root/piper_ros2_ws/install/piper/share/ament_index/resource_index
+creating /root/piper_ros2_ws/install/piper/share/ament_index/resource_index/packages
+symbolically linking /root/piper_ros2_ws/build/piper/resource/piper -> /root/piper_ros2_ws/install/piper/share/ament_index/resource_index/packages
+symbolically linking /root/piper_ros2_ws/build/piper/package.xml -> /root/piper_ros2_ws/install/piper/share/piper
+creating /root/piper_ros2_ws/install/piper/share/piper/launch
+symbolically linking /root/piper_ros2_ws/build/piper/launch/start_single_piper_rviz.launch.py -> /root/piper_ros2_ws/install/piper/share/piper/launch
+symbolically linking /root/piper_ros2_ws/build/piper/launch/start_single_piper.launch.py -> /root/piper_ros2_ws/install/piper/share/piper/launch

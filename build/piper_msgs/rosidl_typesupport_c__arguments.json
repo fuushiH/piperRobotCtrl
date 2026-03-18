@@ -1,0 +1,21 @@
+{
+  "package_name": "piper_msgs",
+  "output_dir": "/root/piper_ros2_ws/build/piper_msgs/rosidl_typesupport_c/piper_msgs",
+  "template_dir": "/opt/ros/foxy/share/rosidl_typesupport_c/resource",
+  "idl_tuples": [
+    "/root/piper_ros2_ws/build/piper_msgs/rosidl_adapter/piper_msgs:msg/PiperStatusMsg.idl",
+    "/root/piper_ros2_ws/build/piper_msgs/rosidl_adapter/piper_msgs:msg/PosCmd.idl",
+    "/root/piper_ros2_ws/build/piper_msgs/rosidl_adapter/piper_msgs:srv/Enable.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/foxy/lib/rosidl_typesupport_c/rosidl_typesupport_c",
+    "/opt/ros/foxy/lib/python3.8/site-packages/rosidl_typesupport_c/__init__.py",
+    "/opt/ros/foxy/share/rosidl_typesupport_c/resource/action__type_support.c.em",
+    "/opt/ros/foxy/share/rosidl_typesupport_c/resource/idl__type_support.cpp.em",
+    "/opt/ros/foxy/share/rosidl_typesupport_c/resource/msg__type_support.cpp.em",
+    "/opt/ros/foxy/share/rosidl_typesupport_c/resource/srv__type_support.cpp.em",
+    "/root/piper_ros2_ws/build/piper_msgs/rosidl_adapter/piper_msgs/msg/PiperStatusMsg.idl",
+    "/root/piper_ros2_ws/build/piper_msgs/rosidl_adapter/piper_msgs/msg/PosCmd.idl",
+    "/root/piper_ros2_ws/build/piper_msgs/rosidl_adapter/piper_msgs/srv/Enable.idl"
+  ]
+}

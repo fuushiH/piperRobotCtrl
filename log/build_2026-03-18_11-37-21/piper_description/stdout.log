@@ -1,0 +1,55 @@
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /root/piper_ros2_ws/build/piper_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//config/joint_names_agx_arm_description.yaml
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//config/piper_gazebo_control.yaml
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//launch/display_xacro.launch.py
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/base_link.STL
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/gripper_base.STL
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link1.STL
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link2.STL
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link3.STL
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link4.STL
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link5.STL
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link6.STL
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link7.STL
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link8.STL
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//urdf/piper_description.csv
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//urdf/piper_description.urdf
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//urdf/piper_description.xacro
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//rviz/rviz.rviz
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/ament_index/resource_index/package_run_dependencies/piper_description
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/ament_index/resource_index/parent_prefix_path/piper_description
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/environment/ament_prefix_path.sh
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/environment/ament_prefix_path.dsv
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/environment/path.sh
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/environment/path.dsv
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/local_setup.bash
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/local_setup.sh
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/local_setup.zsh
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/local_setup.dsv
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/package.dsv
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/ament_index/resource_index/packages/piper_description
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/cmake/piper_descriptionConfig.cmake
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/cmake/piper_descriptionConfig-version.cmake
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/package.xml

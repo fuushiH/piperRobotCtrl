@@ -1,0 +1,61 @@
+[0.195s] Invoking command in '/root/piper_ros2_ws/build/piper_description': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /root/piper_ros2_ws/src/piper_ros/src/piper_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/piper_ros2_ws/install/piper_description
+[0.551s] -- The C compiler identification is GNU 9.4.0
+[0.921s] -- The CXX compiler identification is GNU 9.4.0
+[1.054s] -- Check for working C compiler: /usr/bin/cc
+[1.257s] -- Check for working C compiler: /usr/bin/cc -- works
+[1.259s] -- Detecting C compiler ABI info
+[1.480s] -- Detecting C compiler ABI info - done
+[1.488s] -- Detecting C compile features
+[1.489s] -- Detecting C compile features - done
+[1.492s] -- Check for working CXX compiler: /usr/bin/c++
+[1.685s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.685s] -- Detecting CXX compiler ABI info
+[1.881s] -- Detecting CXX compiler ABI info - done
+[1.889s] -- Detecting CXX compile features
+[1.890s] -- Detecting CXX compile features - done
+[1.900s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.925s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.925s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.078s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.171s] -- Configuring done
+[2.173s] -- Generating done
+[2.174s] -- Build files have been written to: /root/piper_ros2_ws/build/piper_description
+[2.177s] Invoked command in '/root/piper_ros2_ws/build/piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /root/piper_ros2_ws/src/piper_ros/src/piper_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/piper_ros2_ws/install/piper_description
+[2.179s] Invoking command in '/root/piper_ros2_ws/build/piper_description': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /root/piper_ros2_ws/build/piper_description -- -j16 -l16
+[2.232s] Invoked command in '/root/piper_ros2_ws/build/piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /root/piper_ros2_ws/build/piper_description -- -j16 -l16
+[2.247s] Invoking command in '/root/piper_ros2_ws/build/piper_description': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /root/piper_ros2_ws/build/piper_description
+[2.255s] -- Install configuration: ""
+[2.255s] -- Execute custom install script
+[2.257s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//config/joint_names_agx_arm_description.yaml
+[2.270s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//config/piper_gazebo_control.yaml
+[2.285s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//launch/display_xacro.launch.py
+[2.295s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/base_link.STL
+[2.306s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/gripper_base.STL
+[2.316s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link1.STL
+[2.326s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link2.STL
+[2.338s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link3.STL
+[2.350s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link4.STL
+[2.360s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link5.STL
+[2.372s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link6.STL
+[2.385s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link7.STL
+[2.395s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link8.STL
+[2.407s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//urdf/piper_description.csv
+[2.419s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//urdf/piper_description.urdf
+[2.429s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//urdf/piper_description.xacro
+[2.441s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description//rviz/rviz.rviz
+[2.453s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/ament_index/resource_index/package_run_dependencies/piper_description
+[2.466s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/ament_index/resource_index/parent_prefix_path/piper_description
+[2.477s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/environment/ament_prefix_path.sh
+[2.492s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/environment/ament_prefix_path.dsv
+[2.504s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/environment/path.sh
+[2.514s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/environment/path.dsv
+[2.526s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/local_setup.bash
+[2.538s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/local_setup.sh
+[2.548s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/local_setup.zsh
+[2.558s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/local_setup.dsv
+[2.570s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/package.dsv
+[2.578s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/ament_index/resource_index/packages/piper_description
+[2.589s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/cmake/piper_descriptionConfig.cmake
+[2.601s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/cmake/piper_descriptionConfig-version.cmake
+[2.611s] -- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/package.xml
+[2.625s] Invoked command in '/root/piper_ros2_ws/build/piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /root/piper_ros2_ws/build/piper_description

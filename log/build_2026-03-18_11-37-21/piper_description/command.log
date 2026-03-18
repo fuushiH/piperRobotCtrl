@@ -1,0 +1,6 @@
+Invoking command in '/root/piper_ros2_ws/build/piper_description': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /root/piper_ros2_ws/src/piper_ros/src/piper_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/piper_ros2_ws/install/piper_description
+Invoked command in '/root/piper_ros2_ws/build/piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /root/piper_ros2_ws/src/piper_ros/src/piper_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/piper_ros2_ws/install/piper_description
+Invoking command in '/root/piper_ros2_ws/build/piper_description': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /root/piper_ros2_ws/build/piper_description -- -j16 -l16
+Invoked command in '/root/piper_ros2_ws/build/piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /root/piper_ros2_ws/build/piper_description -- -j16 -l16
+Invoking command in '/root/piper_ros2_ws/build/piper_description': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /root/piper_ros2_ws/build/piper_description
+Invoked command in '/root/piper_ros2_ws/build/piper_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /root/piper_ros2_ws/build/piper_description

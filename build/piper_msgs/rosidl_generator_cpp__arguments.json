@@ -1,0 +1,34 @@
+{
+  "package_name": "piper_msgs",
+  "output_dir": "/root/piper_ros2_ws/build/piper_msgs/rosidl_generator_cpp/piper_msgs",
+  "template_dir": "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource",
+  "idl_tuples": [
+    "/root/piper_ros2_ws/build/piper_msgs/rosidl_adapter/piper_msgs:msg/PiperStatusMsg.idl",
+    "/root/piper_ros2_ws/build/piper_msgs/rosidl_adapter/piper_msgs:msg/PosCmd.idl",
+    "/root/piper_ros2_ws/build/piper_msgs/rosidl_adapter/piper_msgs:srv/Enable.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../../../lib/python3.8/site-packages/rosidl_generator_cpp/__init__.py",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/action__builder.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/action__struct.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/action__traits.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/action__type_support.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/idl.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/idl__builder.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/idl__struct.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/idl__traits.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/idl__type_support.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/msg__builder.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/msg__struct.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/msg__traits.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/msg__type_support.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/srv__builder.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/srv__struct.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/srv__traits.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/srv__type_support.hpp.em",
+    "/root/piper_ros2_ws/build/piper_msgs/rosidl_adapter/piper_msgs/msg/PiperStatusMsg.idl",
+    "/root/piper_ros2_ws/build/piper_msgs/rosidl_adapter/piper_msgs/msg/PosCmd.idl",
+    "/root/piper_ros2_ws/build/piper_msgs/rosidl_adapter/piper_msgs/srv/Enable.idl"
+  ]
+}

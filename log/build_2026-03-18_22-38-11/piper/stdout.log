@@ -1,0 +1,34 @@
+running develop
+Removing /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper.egg-link (link to .)
+running egg_info
+writing ../../../../build/piper/piper.egg-info/PKG-INFO
+writing dependency_links to ../../../../build/piper/piper.egg-info/dependency_links.txt
+writing entry points to ../../../../build/piper/piper.egg-info/entry_points.txt
+writing requirements to ../../../../build/piper/piper.egg-info/requires.txt
+writing top-level names to ../../../../build/piper/piper.egg-info/top_level.txt
+reading manifest file '../../../../build/piper/piper.egg-info/SOURCES.txt'
+writing manifest file '../../../../build/piper/piper.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /root/piper_ros2_ws/build/piper/build
+creating /root/piper_ros2_ws/build/piper/build/lib
+creating /root/piper_ros2_ws/build/piper/build/lib/piper
+copying piper/piper_ctrl_single_node.py -> /root/piper_ros2_ws/build/piper/build/lib/piper
+copying piper/__init__.py -> /root/piper_ros2_ws/build/piper/build/lib/piper
+running install
+running install_lib
+creating /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper
+copying /root/piper_ros2_ws/build/piper/build/lib/piper/piper_ctrl_single_node.py -> /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper
+copying /root/piper_ros2_ws/build/piper/build/lib/piper/__init__.py -> /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper
+byte-compiling /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper/piper_ctrl_single_node.py to piper_ctrl_single_node.cpython-38.pyc
+byte-compiling /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper/__init__.py to __init__.cpython-38.pyc
+running install_data
+copying resource/piper -> /root/piper_ros2_ws/install/piper/share/ament_index/resource_index/packages
+copying package.xml -> /root/piper_ros2_ws/install/piper/share/piper
+copying launch/start_single_piper_rviz.launch.py -> /root/piper_ros2_ws/install/piper/share/piper/launch
+copying launch/start_single_piper.launch.py -> /root/piper_ros2_ws/install/piper/share/piper/launch
+running install_egg_info
+Copying ../../../../build/piper/piper.egg-info to /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper-0.0.0-py3.8.egg-info
+running install_scripts
+Installing piper_single_ctrl script to /root/piper_ros2_ws/install/piper/lib/piper
+writing list of installed files to '/root/piper_ros2_ws/build/piper/install.log'

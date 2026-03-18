@@ -1,6 +1,6 @@
 #!/usr/bin/python3
-# EASY-INSTALL-ENTRY-SCRIPT: 'piper','console_scripts','piper_single_ctrl'
-__requires__ = 'piper'
+# EASY-INSTALL-ENTRY-SCRIPT: 'piper==0.0.0','console_scripts','piper_single_ctrl'
+__requires__ = 'piper==0.0.0'
 import re
 import sys
 from pkg_resources import load_entry_point
@@ -8,5 +8,5 @@ from pkg_resources import load_entry_point
 if __name__ == '__main__':
     sys.argv[0] = re.sub(r'(-script\.pyw?|\.exe)?$', '', sys.argv[0])
     sys.exit(
-        load_entry_point('piper', 'console_scripts', 'piper_single_ctrl')()
+        load_entry_point('piper==0.0.0', 'console_scripts', 'piper_single_ctrl')()
     )

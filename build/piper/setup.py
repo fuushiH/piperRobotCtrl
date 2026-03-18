@@ -1,1 +1,0 @@
-/root/piper_ros2_ws/src/piper_ros/src/piper/setup.py

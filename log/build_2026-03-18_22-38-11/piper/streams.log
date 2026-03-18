@@ -1,0 +1,38 @@
+[0.715s] Invoking command in '/root/piper_ros2_ws/build/piper': PYTHONPATH=/root/piper_ros2_ws/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/piper_ros2_ws/install/piper/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /root/piper_ros2_ws/build/piper/build
+[0.887s] running develop
+[0.973s] Removing /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper.egg-link (link to .)
+[0.989s] Invoked command in '/root/piper_ros2_ws/build/piper' returned '0': PYTHONPATH=/root/piper_ros2_ws/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/piper_ros2_ws/install/piper/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /root/piper_ros2_ws/build/piper/build
+[0.993s] Invoking command in '/root/piper_ros2_ws/src/piper_ros/src/piper': PYTHONPATH=/root/piper_ros2_ws/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/piper_ros2_ws/install/piper/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/piper build --build-base /root/piper_ros2_ws/build/piper/build install --record /root/piper_ros2_ws/build/piper/install.log --single-version-externally-managed install_data --force
+[1.144s] running egg_info
+[1.145s] writing ../../../../build/piper/piper.egg-info/PKG-INFO
+[1.147s] writing dependency_links to ../../../../build/piper/piper.egg-info/dependency_links.txt
+[1.147s] writing entry points to ../../../../build/piper/piper.egg-info/entry_points.txt
+[1.148s] writing requirements to ../../../../build/piper/piper.egg-info/requires.txt
+[1.149s] writing top-level names to ../../../../build/piper/piper.egg-info/top_level.txt
+[1.175s] reading manifest file '../../../../build/piper/piper.egg-info/SOURCES.txt'
+[1.176s] writing manifest file '../../../../build/piper/piper.egg-info/SOURCES.txt'
+[1.176s] running build
+[1.176s] running build_py
+[1.176s] creating /root/piper_ros2_ws/build/piper/build
+[1.176s] creating /root/piper_ros2_ws/build/piper/build/lib
+[1.177s] creating /root/piper_ros2_ws/build/piper/build/lib/piper
+[1.178s] copying piper/piper_ctrl_single_node.py -> /root/piper_ros2_ws/build/piper/build/lib/piper
+[1.179s] copying piper/__init__.py -> /root/piper_ros2_ws/build/piper/build/lib/piper
+[1.179s] running install
+[1.180s] running install_lib
+[1.180s] creating /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper
+[1.181s] copying /root/piper_ros2_ws/build/piper/build/lib/piper/piper_ctrl_single_node.py -> /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper
+[1.182s] copying /root/piper_ros2_ws/build/piper/build/lib/piper/__init__.py -> /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper
+[1.183s] byte-compiling /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper/piper_ctrl_single_node.py to piper_ctrl_single_node.cpython-38.pyc
+[1.187s] byte-compiling /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper/__init__.py to __init__.cpython-38.pyc
+[1.188s] running install_data
+[1.188s] copying resource/piper -> /root/piper_ros2_ws/install/piper/share/ament_index/resource_index/packages
+[1.188s] copying package.xml -> /root/piper_ros2_ws/install/piper/share/piper
+[1.188s] copying launch/start_single_piper_rviz.launch.py -> /root/piper_ros2_ws/install/piper/share/piper/launch
+[1.189s] copying launch/start_single_piper.launch.py -> /root/piper_ros2_ws/install/piper/share/piper/launch
+[1.190s] running install_egg_info
+[1.191s] Copying ../../../../build/piper/piper.egg-info to /root/piper_ros2_ws/install/piper/lib/python3.8/site-packages/piper-0.0.0-py3.8.egg-info
+[1.196s] running install_scripts
+[1.210s] Installing piper_single_ctrl script to /root/piper_ros2_ws/install/piper/lib/piper
+[1.211s] writing list of installed files to '/root/piper_ros2_ws/build/piper/install.log'
+[1.229s] Invoked command in '/root/piper_ros2_ws/src/piper_ros/src/piper' returned '0': PYTHONPATH=/root/piper_ros2_ws/build/piper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/piper_ros2_ws/install/piper/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/piper build --build-base /root/piper_ros2_ws/build/piper/build install --record /root/piper_ros2_ws/build/piper/install.log --single-version-externally-managed install_data --force

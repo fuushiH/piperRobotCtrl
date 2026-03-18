@@ -1,0 +1,40 @@
+-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /root/piper_ros2_ws/build/piper_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//config/joint_names_agx_arm_description.yaml
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//config/piper_gazebo_control.yaml
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//launch/display_xacro.launch.py
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/base_link.STL
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/gripper_base.STL
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link1.STL
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link2.STL
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link3.STL
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link4.STL
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link5.STL
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link6.STL
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link7.STL
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//meshes/link8.STL
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//urdf/piper_description.csv
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//urdf/piper_description.urdf
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//urdf/piper_description.xacro
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description//rviz/rviz.rviz
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/ament_index/resource_index/package_run_dependencies/piper_description
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/ament_index/resource_index/parent_prefix_path/piper_description
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description/environment/path.sh
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description/environment/path.dsv
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description/local_setup.bash
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description/local_setup.sh
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description/local_setup.zsh
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description/local_setup.dsv
+-- Symlinking: /root/piper_ros2_ws/install/piper_description/share/piper_description/package.dsv
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/ament_index/resource_index/packages/piper_description
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description/cmake/piper_descriptionConfig.cmake
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description/cmake/piper_descriptionConfig-version.cmake
+-- Up-to-date symlink: /root/piper_ros2_ws/install/piper_description/share/piper_description/package.xml
